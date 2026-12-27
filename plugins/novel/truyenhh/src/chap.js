@@ -10,6 +10,7 @@ function cleanAds(c) {
 }
 function execute(url) {
     var response = get(url);
+    if (response.status === 429) return Response.error("truyenhh.com đang giới hạn tốc độ (HTTP 429), thử lại sau ít phút");
     if (!response.ok) return Response.error("HTTP " + response.status);
     var c = cleanAds(response.html().select(".chuong-content"));
     return Response.success(c.html());
