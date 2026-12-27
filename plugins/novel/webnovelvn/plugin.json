@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Webnovel.vn",
+    "author": "TheVinhLy",
+    "version": 1,
+    "source": "https://webnovel.vn",
+    "regexp": "https?://(?:www\\.)?webnovel\\.vn/[a-z0-9-]+/?$",
+    "description": "Đọc truyện trên webnovel.vn",
+    "locale": "vi_VN",
+    "type": "novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

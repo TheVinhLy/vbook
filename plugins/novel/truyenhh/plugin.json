@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "TruyenHH",
+    "author": "TheVinhLy",
+    "version": 1,
+    "source": "https://truyenhh.com",
+    "regexp": "https?://(?:www\\.)?truyenhh\\.com/truyen/[a-z0-9-]+/?$",
+    "description": "Đọc truyện trên truyenhh.com",
+    "locale": "vi_VN",
+    "type": "novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

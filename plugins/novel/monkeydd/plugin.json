@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "MonkeyD",
+    "author": "TheVinhLy",
+    "version": 1,
+    "source": "https://monkeydd.com",
+    "regexp": "https?://(?:www\\.)?monkeydd\\.com/[a-z0-9-]+\\.html$",
+    "description": "Đọc truyện chữ trên monkeydd.com",
+    "locale": "vi_VN",
+    "type": "novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "detail": "detail.js",
+    "search": "search.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
