@@ -8,9 +8,11 @@ function execute(url) {
         genres.push({ title: a.text(), input: a.attr("href").replace(BASE_URL, ""), script: "gen.js" });
     });
     var author = "";
-    doc.select("dl.row dt").forEach(function (dt) {
-        if (dt.text().indexOf("Tác giả") >= 0) author = dt.nextElementSibling().text();
-    });
+    var dts = doc.select("dl.row dt");
+    var dds = doc.select("dl.row dd");
+    for (var i = 0; i < dts.size(); i++) {
+        if (dts.get(i).text().indexOf("Tác giả") >= 0 && i < dds.size()) author = dds.get(i).text();
+    }
     var desc = doc.select(".story-description");
     desc.select("script, style").remove();
     return Response.success({

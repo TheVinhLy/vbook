@@ -25,6 +25,7 @@ Plugin script conventions (vBook JS runtime, not Node):
 - `page` returns the list of TOC page URLs when the TOC is paginated, and `toc` is then called per page URL.
 
 Per-site notes for the four plugins:
+- Avoid `.parent()`, `.clone()` and `nextElementSibling` in scripts: no other plugin in the repo uses them and vBook rejected search scripts that did. Iterate a container selector and call `.select()` inside it instead. `gen.js`/`search.js` wrap their logic in try/catch and return `Response.error`.
 - All four plugins fetch through `get()` in `config.js` (browser User-Agent; truyenhh returns HTTP 429 to the okhttp UA) and strip affiliate ads (Shopee, Lazada, TikTok) in `chap.js` via `cleanAds`. List parsing shared by `gen.js` and `search.js` lives in `list.js`. Local test harness is not in the repo.
 - truyenhh: chapter list is paginated with `?tc=N`, page count read from `.chuong-nav .cn-info`.
 - webnovel.vn: chapter list pages are `<story>/<n>/`, content is `#chapter-c`.

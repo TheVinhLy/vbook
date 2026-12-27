@@ -1,6 +1,6 @@
 load("config.js");
 load("list.js");
-function execute(url, page) {
+function run(url, page) {
     if (!page) page = "1";
     var path = url.replace(BASE_URL, "");
     var sep = path.indexOf("?") >= 0 ? "&" : "?";
@@ -10,4 +10,12 @@ function execute(url, page) {
     var data = parseList(doc);
     var next = doc.select(".pagination a[href$='page=" + (parseInt(page) + 1) + "']").first();
     return Response.success(data, next ? String(parseInt(page) + 1) : "");
+}
+
+function execute(a, b) {
+    try {
+        return run(a, b);
+    } catch (e) {
+        return Response.error("Lỗi script: " + e);
+    }
 }
