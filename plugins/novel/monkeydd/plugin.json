@@ -2,7 +2,7 @@
   "metadata": {
     "name": "MonkeyD",
     "author": "TheVinhLy",
-    "version": 3,
+    "version": 4,
     "source": "https://monkeydd.com",
     "regexp": "https?://(?:www\\.)?monkeydd\\.com/[a-z0-9-]+\\.html$",
     "description": "Đọc truyện chữ trên monkeydd.com",

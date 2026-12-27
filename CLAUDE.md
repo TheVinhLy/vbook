@@ -29,7 +29,7 @@ Per-site notes for the four plugins:
 - All four plugins fetch through `get()` in `config.js` (browser User-Agent; truyenhh returns HTTP 429 to the okhttp UA) and strip affiliate ads (Shopee, Lazada, TikTok) in `chap.js` via `cleanAds`. List parsing shared by `gen.js` and `search.js` lives in `list.js`. Local test harness is not in the repo.
 - truyenhh: chapter list is paginated with `?tc=N`, page count read from `.chuong-nav .cn-info`.
 - webnovel.vn: chapter list pages are `<story>/<n>/`, content is `#chapter-c`.
-- monkeydd: chapter text is obfuscated with empty `<span class="hash">` elements whose words come from `.hash:before { content: "..." }` rules in the page CSS. `chap.js` rebuilds the text from those rules.
+- monkeydd: from chapter 2 the page shows a Shopee gate (`.actcl`) and keeps the real text hidden in `.actac`; `chap.js` drops the gate and reads `.actac`. Chapter text is obfuscated with empty `<span class="hash">` elements whose words come from `.hash:before { content: "..." }` rules in the page CSS. `chap.js` rebuilds the text from those rules.
 - vivutruyen: TOC is on the story page and listed newest first, so `toc.js` reverses it.
 
 Testing a plugin means running it inside vBook (developer mode, see duongden/vbook README) or the VS Code vbook-extension-maker. The only checks available locally are `node --check src/<file>.js` for syntax and `fetch`ing the target site to confirm selectors.

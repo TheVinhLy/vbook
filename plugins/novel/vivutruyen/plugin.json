@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Vivutruyen",
     "author": "TheVinhLy",
-    "version": 3,
+    "version": 4,
     "source": "https://vivutruyen.net",
     "regexp": "https?://(?:www\\.)?vivutruyen\\.net/[a-z0-9-]+/?$",
     "description": "Đọc truyện trên vivutruyen.net",
