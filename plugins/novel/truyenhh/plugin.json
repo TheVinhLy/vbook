@@ -2,7 +2,7 @@
   "metadata": {
     "name": "TruyenHH",
     "author": "TheVinhLy",
-    "version": 5,
+    "version": 6,
     "source": "https://truyenhh.com",
     "regexp": "https?://(?:www\\.)?truyenhh\\.com/truyen/[a-z0-9-]+/?$",
     "description": "Đọc truyện trên truyenhh.com",
@@ -21,6 +21,6 @@
   },
   "config": {
     "thread_num": 1,
-    "delay": 2500
+    "delay": 7000
   }
 }
