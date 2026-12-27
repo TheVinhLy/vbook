@@ -1,9 +1,10 @@
-load("gen.js");
+load("config.js");
+load("list.js");
 function execute(key, page) {
     if (!page) page = "1";
     var u = BASE_URL + "/" + (page === "1" ? "" : "page/" + page + "/") + "?s=" + encodeURIComponent(key);
-    var response = fetch(u);
-    if (!response.ok) return null;
+    var response = get(u);
+    if (!response.ok) return Response.error("HTTP " + response.status);
     var doc = response.html();
     var data = parseList(doc);
     var next = doc.select("ul.pagination li.active + li a").first() ? String(parseInt(page) + 1) : "";

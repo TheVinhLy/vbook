@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Webnovel.vn",
     "author": "TheVinhLy",
-    "version": 1,
+    "version": 2,
     "source": "https://webnovel.vn",
     "regexp": "https?://(?:www\\.)?webnovel\\.vn/[a-z0-9-]+/?$",
     "description": "Đọc truyện trên webnovel.vn",

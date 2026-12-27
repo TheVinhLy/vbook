@@ -23,8 +23,8 @@ function execute(url, page) {
     if (qi >= 0) { q = path.substring(qi); path = path.substring(0, qi); }
     path = path.replace(/\/+$/, "") + "/";
     var u = BASE_URL + path + (page === "1" ? "" : "page/" + page + "/") + q;
-    var response = fetch(u);
-    if (!response.ok) return null;
+    var response = get(u);
+    if (!response.ok) return Response.error("HTTP " + response.status);
     var doc = response.html();
     var next = doc.select("a.page-numbers.next, a.page-numbers[href*='/page/" + (parseInt(page) + 1) + "/']").first();
     return Response.success(parseList(doc), next ? String(parseInt(page) + 1) : "");

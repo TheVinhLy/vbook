@@ -1,8 +1,8 @@
 load("config.js");
 function execute(url) {
     url = url.replace(/\/+$/, "") + "/";
-    var response = fetch(url);
-    if (!response.ok) return null;
+    var response = get(url);
+    if (!response.ok) return Response.error("HTTP " + response.status);
     var doc = response.html();
     var genres = [];
     doc.select(".book-detail a[href*='webnovel.vn/']").forEach(function (a) {

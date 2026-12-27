@@ -1,7 +1,15 @@
+load("config.js");
+var AD_RE = /shopee|lazada|shp\.ee|spf\.shopee|tiktok\.com|traveloka|accesstrade|được đăng tải duy nhất|mở ứng dụng|click vào (?:liên kết|link)|quảng cáo/i;
+function cleanAds(c) {
+    c.select("script, style, ins, iframe, a, .ads, .adsbygoogle, [class*=qc], [class*=aff], [id*=aff], [class*=banner], .bastorypush").remove();
+    c.select("p, div").forEach(function (e) {
+        if (AD_RE.test(e.text())) e.remove();
+    });
+    return c;
+}
 function execute(url) {
-    var response = fetch(url);
-    if (!response.ok) return null;
-    var c = response.html().select(".chuong-content");
-    c.select("script, style, ins, iframe, .ads").remove();
+    var response = get(url);
+    if (!response.ok) return Response.error("HTTP " + response.status);
+    var c = cleanAds(response.html().select(".chuong-content"));
     return Response.success(c.html());
 }

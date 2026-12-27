@@ -1,6 +1,6 @@
 load("config.js");
 function execute() {
-    var doc = fetch(BASE_URL + "/").html();
+    var doc = get(BASE_URL + "/").html();
     var seen = {}, data = [];
     doc.select("a[href*='/the-loai/']").forEach(function (a) {
         var h = a.attr("href").replace(BASE_URL, "");

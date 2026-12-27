@@ -1,7 +1,7 @@
 load("config.js");
 function execute(url) {
-    var response = fetch(url);
-    if (!response.ok) return null;
+    var response = get(url);
+    if (!response.ok) return Response.error("HTTP " + response.status);
     var doc = response.html();
     var genres = [];
     doc.select("a.cate-item").forEach(function (a) {

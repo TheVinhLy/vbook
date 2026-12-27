@@ -1,7 +1,7 @@
 load("config.js");
 function execute(key, page) {
-    var response = fetch(BASE_URL + "/", { queries: { s: key } });
-    if (!response.ok) return null;
+    var response = get(BASE_URL + "/", { s: key });
+    if (!response.ok) return Response.error("HTTP " + response.status);
     var doc = response.html();
     var data = [];
     doc.select(".sr-info").forEach(function (e) {
