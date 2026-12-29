@@ -1402,11 +1402,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/truyendich-vn/icon.png"
     },
     {
-      "name": "truyenfull",
+      "name": "Truyện Full",
       "author": "vBook",
-      "version": 22,
+      "version": 23,
       "source": "https://truyenfull.live",
-      "description": "Đọc truyện trên trang Truyện full",
+      "description": "Đọc truyện trên truyenfull.live",
       "type": "novel",
       "locale": "vi_VN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/truyenfull/plugin.zip",

@@ -1,0 +1,16 @@
+load("config.js");
+load("list.js");
+function run(key, page) {
+    if (!page) page = "1";
+    var response = get(BASE_URL + "/tim-kiem/", { tukhoa: key, page: page });
+    if (!response.ok) return Response.error("HTTP " + response.status);
+    var doc = response.html();
+    return Response.success(parseList(doc), hasNext(doc) ? String(parseInt(page) + 1) : "");
+}
+function execute(a, b) {
+    try {
+        return run(a, b);
+    } catch (e) {
+        return Response.error("Lỗi script: " + e);
+    }
+}

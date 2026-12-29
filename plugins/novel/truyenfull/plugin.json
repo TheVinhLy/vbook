@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Truyện Full",
+    "author": "TheVinhLy",
+    "version": 23,
+    "source": "https://truyenfull.live",
+    "regexp": "^https?://(?:www\\.)?truyenfull\\.live/[a-z0-9-]+/?(?:\\?.*)?$",
+    "description": "Đọc truyện trên truyenfull.live",
+    "locale": "vi_VN",
+    "type": "novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
