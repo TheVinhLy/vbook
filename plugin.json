@@ -576,9 +576,9 @@
     {
       "name": "Hako Novel",
       "author": "vBook",
-      "version": 13,
+      "version": 14,
       "source": "https://docln.sbs",
-      "description": "Đọc truyện trên trang Hako",
+      "description": "Đọc light novel trên Hako (docln.sbs)",
       "type": "novel",
       "locale": "vi_VN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/hako-novel/plugin.zip",
