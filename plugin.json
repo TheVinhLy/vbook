@@ -1635,7 +1635,7 @@
     {
       "name": "Wattpad",
       "author": "vBook",
-      "version": 6,
+      "version": 7,
       "source": "https://www.wattpad.com",
       "description": "Đọc truyện trên trang Wattpad",
       "type": "novel",
