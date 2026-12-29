@@ -103,7 +103,7 @@
     {
       "name": "Danbooru",
       "author": "Nahona",
-      "version": 1,
+      "version": 3,
       "source": "https://danbooru.donmai.us",
       "description": "Đọc truyện trên trang Danbooru",
       "type": "comic",
@@ -178,7 +178,8 @@
       "description": "Đọc truyện trên trang https://hentaic.net",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentaic/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentaic/icon.png",
-      "tag": "nsfw"
+      "tag": "nsfw",
+      "type": "comic"
     },
     {
       "name": "hentaiporns",
@@ -188,7 +189,8 @@
       "description": "Đọc truyện trên trang https://hentaiporns.net",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentaiporns/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentaiporns/icon.png",
-      "tag": "nsfw"
+      "tag": "nsfw",
+      "type": "comic"
     },
     {
       "name": "hentairead",
@@ -198,7 +200,8 @@
       "description": "Đọc truyện trên trang https://hentairead.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentairead/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentairead/icon.png",
-      "tag": "nsfw"
+      "tag": "nsfw",
+      "type": "comic"
     },
     {
       "name": "hentairules",
@@ -208,7 +211,8 @@
       "description": "Đọc truyện trên trang https://www.hentairules.net",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentairules/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/hentairules/icon.png",
-      "tag": "nsfw"
+      "tag": "nsfw",
+      "type": "comic"
     },
     {
       "name": "HentaiZBot",
@@ -230,7 +234,8 @@
       "description": "Đọc truyện trên trang https://ihentai.info",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/ihentai/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/ihentai/icon.png",
-      "tag": "nsfw"
+      "tag": "nsfw",
+      "type": "comic"
     },
     {
       "name": "mangadistrict",
@@ -264,7 +269,8 @@
       "description": "Đọc truyện trên trang https://manhwas.men",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/manhwas/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/18/novel/manhwas/icon.png",
-      "tag": "nsfw"
+      "tag": "nsfw",
+      "type": "comic"
     },
     {
       "name": "nHentai",

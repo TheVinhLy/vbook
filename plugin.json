@@ -66,7 +66,8 @@
       "source": "https://www.17k.com",
       "description": "Đọc truyện trên trang https://www.17k.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/17k/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/17k/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/17k/icon.png",
+      "type": "chinese_novel"
     },
     {
       "name": "18biquge",
@@ -137,7 +138,7 @@
     {
       "name": "69shu",
       "author": "bqy",
-      "version": 1,
+      "version": 5,
       "source": "https://www.69shu.com/",
       "description": "69shu",
       "type": "chinese_novel",
@@ -207,7 +208,9 @@
       "source": "https://8muses.com",
       "description": "Đọc truyện trên trang https://8muses.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/8muses/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/8muses/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/8muses/icon.png",
+      "type": "comic",
+      "locale": "en"
     },
     {
       "name": "94yd",
@@ -292,7 +295,7 @@
       "version": 4,
       "source": "https://www.bilinovel.net",
       "description": "Trang này ban rất gắt. Tải chậm để không bị ban. Bị ban thì ko fix nữa =)).",
-      "type": "chinese_novel",
+      "type": "novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/bili-light-novel/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/bili-light-novel/icon.png"
@@ -354,7 +357,7 @@
     {
       "name": "Cijige",
       "author": "AleshaOnOn",
-      "version": 1,
+      "version": 2,
       "source": "https://cijige.com",
       "description": "Đọc truyện trên trang Cijige",
       "type": "chinese_novel",
@@ -478,7 +481,7 @@
       "version": 4,
       "source": "https://xgmf.zuanqianyi.com",
       "description": "Tiểu thuyết dưa hấu",
-      "type": "forum",
+      "type": "novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/forum/dua-hau/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/forum/dua-hau/icon.png"
@@ -519,7 +522,7 @@
     {
       "name": "ffxs8",
       "author": "Moleys",
-      "version": 1,
+      "version": 2,
       "source": "http://www.ffxs8.com",
       "description": "Đọc truyện trên trang http://www.ffxs8.com",
       "type": "chinese_novel",
@@ -567,7 +570,8 @@
       "source": "https://www.haitanglin.com",
       "description": "Đọc truyện trên trang https://www.haitanglin.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/haitanglin/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/haitanglin/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/haitanglin/icon.png",
+      "type": "chinese_novel"
     },
     {
       "name": "Hako Novel",
@@ -587,7 +591,8 @@
       "source": "https://hiperdex.com",
       "description": "Đọc truyện trên trang https://hiperdex.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/hiperdex/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/hiperdex/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/hiperdex/icon.png",
+      "type": "comic"
     },
     {
       "name": "html5.qq.com",
@@ -683,7 +688,7 @@
       "version": 73,
       "source": "https://www.jjwxc.net",
       "description": "Đọc truyện trên Tấn Giang",
-      "type": "chinese_novel",
+      "type": "novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/jjwxc-repo-duongden/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/jjwxc-repo-duongden/icon.png"
@@ -706,7 +711,9 @@
       "source": "https://kakuyomu.jp/",
       "description": "書ける、読める、伝えられる！",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/kakuyomu/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/kakuyomu/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/kakuyomu/icon.png",
+      "type": "novel",
+      "locale": "ja-JP"
     },
     {
       "name": "kanshuwu",
@@ -781,7 +788,8 @@
       "source": "http://www.liquge.com",
       "description": "Đọc truyện trên trang http://www.liquge.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/liquge/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/liquge/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/liquge/icon.png",
+      "type": "chinese_novel"
     },
     {
       "name": "LOFTER",
@@ -789,7 +797,7 @@
       "version": 21,
       "source": "https://www.lofter.com",
       "description": "Đọc bài chữ và tuyển tập LOFTER. Tìm #tên tuyển tập, @tác giả; nội dung giới hạn cần phiên có quyền đọc.",
-      "type": "forum",
+      "type": "novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/forum/lofter/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/forum/lofter/icon.png"
@@ -801,7 +809,8 @@
       "source": "https://www.lrxs.org",
       "description": "Đọc truyện trên trang https://www.lrxs.org",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/lrxs/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/lrxs/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/lrxs/icon.png",
+      "type": "chinese_novel"
     },
     {
       "name": "Luvevaland",
@@ -843,7 +852,8 @@
       "source": "https://www.manga-raw.club",
       "description": "Đọc truyện trên trang https://www.manga-raw.club",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/manga-raw/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/manga-raw/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/manga-raw/icon.png",
+      "type": "comic"
     },
     {
       "name": "manga18fx",
@@ -852,7 +862,8 @@
       "source": "https://manga18fx.com",
       "description": "Đọc truyện trên trang https://manga18fx.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/manga18fx/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/manga18fx/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/manga18fx/icon.png",
+      "type": "comic"
     },
     {
       "name": "MangaDex",
@@ -872,7 +883,8 @@
       "source": "https://mangayeh.com",
       "description": "Đọc truyện trên trang https://mangayeh.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/mangayeh/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/mangayeh/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/mangayeh/icon.png",
+      "type": "comic"
     },
     {
       "name": "masiro 📖🔑",
@@ -888,7 +900,7 @@
     {
       "name": "MatoDex",
       "author": "Suicao",
-      "version": 2,
+      "version": 1,
       "source": "https://mato.suicaodex.com",
       "description": "Đọc Mato Seihei no Slave trên MatoDex",
       "type": "comic",
@@ -1013,7 +1025,9 @@
       "source": "https://www.piaotian55.net",
       "description": "Đọc truyện trên trang https://www.piaotian55.net",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/piaotian5/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/piaotian5/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/piaotian5/icon.png",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
     },
     {
       "name": "pixiv",
@@ -1044,7 +1058,9 @@
       "source": "https://www.piaotian.com",
       "description": "Đọc truyện trên trang https://www.piaotian.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/ptwxz/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/ptwxz/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/ptwxz/icon.png",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
     },
     {
       "name": "ptwxzOrg",
@@ -1075,7 +1091,9 @@
       "source": "https://www.qidian.com",
       "description": "Đọc truyện trên trang https://www.qidian.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/qidian/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/qidian/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/qidian/icon.png",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
     },
     {
       "name": "qimao - repo Đường đen",
@@ -1083,7 +1101,7 @@
       "version": 46,
       "source": "https://www.qimao.com",
       "description": "Đọc truyện trên trang qimao",
-      "type": "chinese_novel",
+      "type": "novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/qimao-repo-uong-en/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/qimao-repo-uong-en/icon.png"
@@ -1102,7 +1120,7 @@
     {
       "name": "qiuxiaoshuo",
       "author": "bqy",
-      "version": 1,
+      "version": 2,
       "source": "https://qiuxiaoshuo.org/",
       "description": "qiuxiaoshuo",
       "type": "chinese_novel",
@@ -1172,7 +1190,9 @@
       "source": "https://rawdevart.com",
       "description": "Đọc truyện trên trang https://rawdevart.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/rawdevart/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/rawdevart/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/rawdevart/icon.png",
+      "type": "comic",
+      "locale": "ja"
     },
     {
       "name": "rourouwu",
@@ -1247,7 +1267,8 @@
       "source": "https://skymanga.co",
       "description": "Đọc truyện trên trang https://skymanga.co",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/skymanga/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/skymanga/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/skymanga/icon.png",
+      "type": "comic"
     },
     {
       "name": "sohu",
@@ -1263,10 +1284,10 @@
     {
       "name": "STV",
       "author": "bqy",
-      "version": 2,
+      "version": 7,
       "source": "http://sangtacviet.vip",
       "description": "STV",
-      "type": "novel",
+      "type": "chinese_novel",
       "locale": "vi_VN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/stv/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/stv/icon.png"
@@ -1274,7 +1295,7 @@
     {
       "name": "STV Home",
       "author": "bqy",
-      "version": 2,
+      "version": 5,
       "source": "http://sangtacviet.com",
       "description": "STV Home",
       "type": "novel",
@@ -1288,7 +1309,7 @@
       "version": 11,
       "source": "https://www.suduguu.com",
       "description": "Đọc truyện trên trang sudugu",
-      "type": "chinese_novel",
+      "type": "novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/sudugu/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/sudugu/icon.png"
@@ -1307,11 +1328,13 @@
     {
       "name": "Syosetu",
       "author": "Beast666",
-      "version": 5,
+      "version": 6,
       "source": "https://yomou.syosetu.com/",
       "description": "小説を読もう！",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/syosetu/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/syosetu/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/syosetu/icon.png",
+      "type": "novel",
+      "locale": "ja-JP"
     },
     {
       "name": "szyangxiao",
@@ -1330,7 +1353,7 @@
       "version": 5,
       "source": "https://tybook.taoyuewenhua.net",
       "description": "Tao novel.",
-      "type": "chinese_novel",
+      "type": "novel",
       "locale": "zh-CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/taonovel/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/taonovel/icon.png"
@@ -1425,7 +1448,7 @@
     {
       "name": "Truyện LH",
       "author": "bexom",
-      "version": 1,
+      "version": 2,
       "type": "comic",
       "locate": "vi_VN",
       "source": "https://truyenlh.com",
@@ -1473,7 +1496,9 @@
       "source": "http://trxs.cc",
       "description": "Đọc truyện trên trang http://trxs.cc",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/trxs/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/trxs/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/trxs/icon.png",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
     },
     {
       "name": "Trùm Truyện",
@@ -1615,7 +1640,8 @@
       "description": "Đọc truyện trên trang Wattpad",
       "type": "novel",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/wattpad/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/wattpad/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/wattpad/icon.png",
+      "locale": "global"
     },
     {
       "name": "Weeb Central",
@@ -1712,7 +1738,8 @@
       "source": "https://www.xbiquge.so",
       "description": "Đọc truyện trên trang https://www.xbiquge.so",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/xbiquge/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/xbiquge/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/xbiquge/icon.png",
+      "type": "chinese_novel"
     },
     {
       "name": "Xiaoshubao",
@@ -1753,7 +1780,7 @@
       "version": 12,
       "source": "https://www.ypshuo.com",
       "description": "Đọc bình luận truyện trên trang ypshuo",
-      "type": "chinese_novel",
+      "type": "forum",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/ypshuo-binh-luan-sach/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/ypshuo-binh-luan-sach/icon.png"
@@ -1765,12 +1792,13 @@
       "source": "https://yurineko.net",
       "description": "Đọc truyện trên trang https://yurineko.net",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/yuri-neko/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/yuri-neko/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/yuri-neko/icon.png",
+      "type": "comic"
     },
     {
       "name": "Yushubo",
       "author": "bqy",
-      "version": 2,
+      "version": 5,
       "source": "http://yushubo.com",
       "description": "Yushubo",
       "type": "chinese_novel",
@@ -1807,7 +1835,8 @@
       "source": "http://www.zongheng.com",
       "description": "Đọc truyện trên trang http://www.zongheng.com",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/zongheng/plugin.zip",
-      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/zongheng/icon.png"
+      "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/zongheng/icon.png",
+      "type": "chinese_novel"
     },
     {
       "name": "搜笔趣阁",
