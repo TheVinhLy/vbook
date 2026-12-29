@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "name": "deqixsorg",
+    "author": "TheVinhLy",
+    "version": 3,
+    "source": "https://www.deqixs.org",
+    "regexp": "^https?://(?:www\\.)?deqixs\\.org/\\d+/?$",
+    "description": "Đọc truyện chữ Trung Quốc trên deqixs.org",
+    "locale": "zh_CN",
+    "type": "chinese_novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "thread_num": 1,
+    "delay": 1500
+  }
+}

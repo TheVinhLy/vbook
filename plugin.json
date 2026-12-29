@@ -423,9 +423,9 @@
     {
       "name": "deqixsorg",
       "author": "Đường đen",
-      "version": 2,
+      "version": 3,
       "source": "https://www.deqixs.org",
-      "description": "Đọc truyện trên trang deqixs.org",
+      "description": "Đọc truyện chữ Trung Quốc trên deqixs.org",
       "type": "chinese_novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/deqixsorg/plugin.zip",
