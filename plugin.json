@@ -191,11 +191,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/82zw/icon.png"
     },
     {
-      "name": "8book",
+      "name": "8book.com",
       "author": "Đường đen",
-      "version": 7,
+      "version": 8,
       "source": "https://www.8book.com",
-      "description": "Đọc novel trên trang 8book",
+      "description": "無限小說 - đọc truyện chữ Trung Quốc trên 8book.com",
       "type": "chinese_novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/8book/plugin.zip",

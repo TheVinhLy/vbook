@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "8book.com",
+    "author": "TheVinhLy",
+    "version": 8,
+    "source": "https://www.8book.com",
+    "regexp": "^https?://(?:www\\.)?8book\\.com/(?:novelbooks|read)/\\d+/?(?:\\?\\d+)?$",
+    "description": "無限小說 - đọc truyện chữ Trung Quốc trên 8book.com",
+    "locale": "zh_TW",
+    "type": "chinese_novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
