@@ -977,9 +977,9 @@
     {
       "name": "Novel Next",
       "author": "Đường đen",
-      "version": 6,
+      "version": 7,
       "source": "https://www.novelnext.me",
-      "description": "Đọc truyện trên trang Novel Next",
+      "description": "Read novels on novelnext.me",
       "locale": "en_US",
       "type": "novel",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/novel-next/plugin.zip",
