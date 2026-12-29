@@ -1151,11 +1151,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/audio/qq-music/icon.png"
     },
     {
-      "name": "quanben - repo Đường đen",
+      "name": "quanben",
       "author": "hajljnopera",
-      "version": 5,
+      "version": 56,
       "source": "https://quanben.io",
-      "description": "Đọc truyện trên trang quanben",
+      "description": "Đọc truyện chữ Trung Quốc trên quanben.io",
       "type": "chinese_novel",
       "locale": "zh-CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/quanben-repo-uong-en/plugin.zip",

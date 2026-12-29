@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "quanben",
+    "author": "TheVinhLy",
+    "version": 56,
+    "source": "https://quanben.io",
+    "regexp": "^(?:https?://)?(?:www\\.|big5\\.)?quanben\\.io/n/[^/]+/?$",
+    "description": "Đọc truyện chữ Trung Quốc trên quanben.io",
+    "locale": "zh_CN",
+    "type": "chinese_novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
