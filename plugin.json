@@ -401,7 +401,7 @@
     {
       "name": "damixs",
       "author": "Nahona",
-      "version": 1,
+      "version": 2,
       "source": "https://www.damixs.info/",
       "description": "Đọc truyện trên trang Damixs",
       "type": "chinese_novel",
@@ -1197,7 +1197,7 @@
     {
       "name": "rourouwu",
       "author": "Nahona",
-      "version": 2,
+      "version": 3,
       "source": "https://wap.rourouwu.com/",
       "description": "Đọc truyện trên trang rourouwu",
       "type": "chinese_novel",
@@ -1372,7 +1372,7 @@
     {
       "name": "Top Truyện",
       "author": "Nahona",
-      "version": 9,
+      "version": 10,
       "source": "https://www.toptruyenww.pro/",
       "description": "Đọc truyện trên trang Top Truyện",
       "type": "comic",
@@ -1547,7 +1547,7 @@
     {
       "name": "twkan",
       "author": "B",
-      "version": 3,
+      "version": 4,
       "source": "https://twkan.com",
       "description": "Đọc truyện trên trang twkan",
       "type": "chinese_novel",
@@ -1712,7 +1712,7 @@
     {
       "name": "Xbanxia",
       "author": "bexom",
-      "version": 1,
+      "version": 2,
       "source": "https://www.xbanxia.com",
       "description": "Đọc truyện trên trang Xbanxia",
       "type": "chinese_novel",
@@ -1766,7 +1766,7 @@
     {
       "name": "Yousuu",
       "author": "bqy",
-      "version": 1,
+      "version": 2,
       "source": "https://www.yousuu.com/",
       "description": "yousuu",
       "type": "chinese_novel",
