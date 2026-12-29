@@ -1470,9 +1470,9 @@
     {
       "name": "Truyện Zhihu Tổng Hợp",
       "author": "Đường đen",
-      "version": 12,
+      "version": 13,
       "source": "https://www.truyendexuat.com",
-      "description": "Tổng hợp nguồn truyện Zhihu",
+      "description": "Đọc truyện trên truyendexuat.com",
       "type": "novel",
       "locale": "vi_VN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/truyen-zhihu-tong-hop/plugin.zip",

@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Truyện Zhihu Tổng Hợp",
+    "author": "TheVinhLy",
+    "version": 13,
+    "source": "https://truyendexuat.com",
+    "regexp": "^https?://(?:www\\.)?truyendexuat\\.com/truyen/[a-z0-9-]+/?(?:\\?.*)?$",
+    "description": "Đọc truyện trên truyendexuat.com",
+    "locale": "vi_VN",
+    "type": "novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
