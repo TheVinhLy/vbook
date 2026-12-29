@@ -1361,9 +1361,9 @@
     {
       "name": "Tinh Linh",
       "author": "Đường đen",
-      "version": 6,
+      "version": 7,
       "source": "https://tinhlinh.com",
-      "description": "Đọc truyện trên trang https://tinhlinh.com",
+      "description": "Đọc truyện trên tinhlinh.com",
       "locale": "vi_VN",
       "type": "novel",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/tinh-linh/plugin.zip",
