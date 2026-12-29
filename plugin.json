@@ -639,11 +639,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/idejian/icon.png"
     },
     {
-      "name": "ijjjxsxzw",
+      "name": "久久小说网",
       "author": "Đường đen",
-      "version": 9,
+      "version": 10,
       "source": "https://m.ijjjxsxzw.com/",
-      "description": "Đọc truyện trên trang ijjjxsxzw",
+      "description": "Đọc truyện chữ Trung Quốc trên ijjjxsxzw.com",
       "type": "chinese_novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/ijjjxsxzw/plugin.zip",

@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "久久小说网",
+    "author": "TheVinhLy",
+    "version": 10,
+    "source": "https://m.ijjjxsxzw.com",
+    "regexp": "(https?://)?(www\\.|m\\.)?ijjjxsxzw\\.com/txt/\\d+\\.html([?#].*)?",
+    "description": "Đọc truyện chữ Trung Quốc trên ijjjxsxzw.com",
+    "locale": "zh_CN",
+    "type": "chinese_novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
