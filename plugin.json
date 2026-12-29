@@ -1721,11 +1721,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/xbanxia/icon.png"
     },
     {
-      "name": "Xbanxia - repo Đường đen",
+      "name": "Xbanxia - 半夏小說",
       "author": "Đường đen",
-      "version": 6,
+      "version": 7,
       "source": "https://www.xbanxia.cc",
-      "description": "Đọc truyện trên trang Xbanxia",
+      "description": "Đọc truyện trên trang Xbanxia (半夏小說)",
       "type": "chinese_novel",
       "locale": "zh-CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/xbanxia-repo-uong-en/plugin.zip",

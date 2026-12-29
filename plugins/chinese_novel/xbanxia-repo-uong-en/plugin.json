@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "Xbanxia - 半夏小說",
+    "author": "TheVinhLy",
+    "version": 7,
+    "source": "https://www.xbanxia.cc",
+    "regexp": "^https?://(?:www\\.)?(?:xbanxia|banxia)\\.cc/books/\\d+\\.html/?$",
+    "description": "Đọc truyện trên trang Xbanxia (半夏小說)",
+    "locale": "zh_TW",
+    "type": "chinese_novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
