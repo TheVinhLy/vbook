@@ -630,9 +630,9 @@
     {
       "name": "idejian",
       "author": "Đường đen",
-      "version": 13,
+      "version": 14,
       "source": "https://staticm.idejian.com",
-      "description": "Đọc truyện trên trang idejian",
+      "description": "Đọc truyện chữ Trung Quốc trên idejian (得间免费小说). Chỉ đọc được chương miễn phí.",
       "type": "chinese_novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/idejian/plugin.zip",

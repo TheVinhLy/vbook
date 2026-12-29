@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "name": "idejian",
+    "author": "TheVinhLy",
+    "version": 14,
+    "source": "https://staticm.idejian.com",
+    "regexp": "https?://(?:(?:www\\.|staticm\\.)?idejian\\.com/book/\\d+/?|(?:qq|wechat)\\.idejian\\.com/api/(?:qq|wechat)/book/\\d+/?)",
+    "description": "Đọc truyện chữ Trung Quốc trên idejian (得间免费小说). Chỉ đọc được chương miễn phí.",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "thread_num": 1,
+    "delay": 1000
+  }
+}
