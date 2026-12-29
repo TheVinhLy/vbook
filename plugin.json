@@ -1162,11 +1162,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/quanben-repo-uong-en/icon.png"
     },
     {
-      "name": "quanwenyuedu",
+      "name": "全文阅读 - Quanwenyuedu",
       "author": "Đường đen",
-      "version": 2,
+      "version": 3,
       "source": "https://www.quanwenyuedu.io",
-      "description": "Đọc truyện trên trang quanwenyuedu",
+      "description": "Đọc truyện chữ Trung Quốc trên quanwenyuedu.io",
       "type": "chinese_novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/quanwenyuedu/plugin.zip",

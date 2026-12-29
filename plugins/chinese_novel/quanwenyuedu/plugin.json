@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "全文阅读 - Quanwenyuedu",
+    "author": "TheVinhLy",
+    "version": 3,
+    "source": "https://www.quanwenyuedu.io",
+    "regexp": "(https?://)?(www\\.)?quanwenyuedu\\.io/n/[a-zA-Z0-9-]+(/(xiaoshuo|\\d+)\\.html)?/?",
+    "description": "Đọc truyện chữ Trung Quốc trên quanwenyuedu.io",
+    "locale": "zh_CN",
+    "type": "chinese_novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
