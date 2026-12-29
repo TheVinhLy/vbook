@@ -498,11 +498,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/ebookbao/icon.png"
     },
     {
-      "name": "Fan MTL",
+      "name": "FanMTL",
       "author": "Đường đen",
-      "version": 2,
+      "version": 3,
       "source": "https://www.fanmtl.com",
-      "description": "Đọc truyện trên trang Fan MTL",
+      "description": "Read web novels (MTL) on FanMTL",
       "locale": "en_US",
       "type": "novel",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/fan-mtl/plugin.zip",
