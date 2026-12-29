@@ -410,11 +410,11 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/damixs/icon.png"
     },
     {
-      "name": "deqixs",
+      "name": "得奇小说网-deqixs",
       "author": "Đường đen",
-      "version": 10,
+      "version": 11,
       "source": "https://www.deqixss.com",
-      "description": "Đọc truyện trên trang deqixs",
+      "description": "Đọc truyện chữ Trung Quốc trên deqixss.com",
       "type": "chinese_novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/deqixs/plugin.zip",
