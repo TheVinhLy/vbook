@@ -1304,12 +1304,12 @@
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/stv-home/icon.png"
     },
     {
-      "name": "sudugu",
+      "name": "速读谷 - Sudugu",
       "author": "Đường đen",
-      "version": 11,
+      "version": 12,
       "source": "https://www.suduguu.com",
-      "description": "Đọc truyện trên trang sudugu",
-      "type": "novel",
+      "description": "Đọc truyện chữ Trung Quốc trên suduguu.com",
+      "type": "chinese_novel",
       "locale": "zh_CN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/sudugu/plugin.zip",
       "icon": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/chinese_novel/sudugu/icon.png"

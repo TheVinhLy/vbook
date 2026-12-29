@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "name": "速读谷 - Sudugu",
+    "author": "TheVinhLy",
+    "version": 12,
+    "source": "https://www.suduguu.com",
+    "regexp": "^https?://(?:www\\.)?(?:sudugu\\.(?:org|com)|suduguu\\.com)/\\d+/?$",
+    "description": "Đọc truyện chữ Trung Quốc trên suduguu.com",
+    "locale": "zh_CN",
+    "type": "chinese_novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}
