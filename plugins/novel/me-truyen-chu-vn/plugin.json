@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "name": "Mê Truyện Chữ VN",
+    "author": "TheVinhLy",
+    "version": 6,
+    "source": "https://metruyenchu.com.vn",
+    "regexp": "^https?://(?:www\\.)?metruyenchu\\.com\\.vn/[a-z0-9-]+/?$",
+    "description": "Đọc truyện trên metruyenchu.com.vn",
+    "locale": "vi_VN",
+    "type": "novel",
+    "language": "javascript"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

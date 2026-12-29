@@ -933,9 +933,9 @@
     {
       "name": "Mê Truyện Chữ VN",
       "author": "Nahona",
-      "version": 5,
+      "version": 6,
       "source": "https://metruyenchu.com.vn/",
-      "description": "Đọc truyện trên trang MTC",
+      "description": "Đọc truyện trên metruyenchu.com.vn",
       "type": "novel",
       "locale": "vi_VN",
       "path": "https://raw.githubusercontent.com/TheVinhLy/vbook/main/plugins/novel/me-truyen-chu-vn/plugin.zip",
